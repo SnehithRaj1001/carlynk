@@ -1,0 +1,27 @@
+{
+    "firestore": {
+        "rules": "firestore.rules"
+    },
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "autonova-474849",
+                    "appId": "1:963034391590:android:d9bfbe05c3a17ba01772e7",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "autonova-474849",
+                    "configurations": {
+                        "android": "1:963034391590:android:d9bfbe05c3a17ba01772e7",
+                        "ios": "1:963034391590:ios:c2d9aae27147be861772e7",
+                        "web": "1:963034391590:web:3764067e0451d31c1772e7",
+                        "windows": "1:963034391590:web:b295ffa3cb5f91531772e7"
+                    }
+                }
+            }
+        }
+    }
+}
